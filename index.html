@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pokemon Api</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="card">
+        <p class="eyebrow">PokeDeckApi</p>
+        <h1>PokeDex Search</h1>
+
+        <div class="search-row">
+            <input type="text" id="poke-input" placeholder="e.g gengar, pikachu...">
+            <button type="button" onclick="getPokemon()">Search</button>
+        </div>
+        <p id="error-msg" class="error-msg"></p>
+
+        <div class="result" id="result-box">
+            <img id="pokepic" ">
+            <h2 id="poke-name"></h2>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
